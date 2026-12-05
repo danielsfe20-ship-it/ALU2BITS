@@ -1,10 +1,4 @@
-# Tiny Tapeout Verilog Project - ALU 2 Bits
-
-[![gds](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/gds.yaml/badge.svg)](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/gds.yaml)
-[![docs](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/docs.yaml/badge.svg)](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/docs.yaml)
-[![test](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/test.yaml/badge.svg)](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/test.yaml)
-[![fpga](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/fpga.yaml/badge.svg)](https://github.com/TU_USUARIO/TU_REPOSITORIO/actions/workflows/fpga.yaml)
-
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 ## How it works
 
 This project implements a **2-bit Arithmetic Logic Unit (ALU)** wrapped inside the standard Tiny Tapeout interface (`tt_um_alu_2bit`).
